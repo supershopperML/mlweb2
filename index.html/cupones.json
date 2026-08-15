@@ -1,0 +1,20 @@
+{
+  "linkAfiliadoPredeterminado": "https://www.mercadolibre.com.mx/afiliados/TU-LINK-AQUI",
+
+  "_instrucciones": "Edita este archivo cada día para actualizar los cupones. 'codigo' es lo que se copia. 'titulo' es lo que se ve en la tarjeta. 'link' es opcional: si lo dejas vacío (\"\") se usa el link de arriba.",
+
+  "cupones": [
+    { "titulo": "10% OFF Electrónica",        "codigo": "ML10ELEC",   "link": "" },
+    { "titulo": "Envío gratis",                "codigo": "ENVIOGRATIS","link": "" },
+    { "titulo": "15% OFF Moda y calzado",      "codigo": "MODA15",     "link": "" },
+    { "titulo": "20% OFF Hogar",               "codigo": "HOGAR20",    "link": "" },
+    { "titulo": "$50 OFF Tecnología",          "codigo": "TECH50",     "link": "" },
+    { "titulo": "5% extra Supermercado",       "codigo": "SUPER5",     "link": "" },
+    { "titulo": "10% OFF Belleza",             "codigo": "BELLEZA10",  "link": "" },
+    { "titulo": "12% OFF Deportes",            "codigo": "DEPORTE12",  "link": "" },
+    { "titulo": "15% OFF Juguetes",            "codigo": "JUGUETES15", "link": "" },
+    { "titulo": "10% OFF Mascotas",            "codigo": "MASCOTA10",  "link": "" },
+    { "titulo": "8% OFF Herramientas",         "codigo": "HERRAM8",    "link": "" },
+    { "titulo": "18% OFF Muebles",             "codigo": "MUEBLE18",   "link": "" }
+  ]
+}
